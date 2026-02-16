@@ -1,0 +1,10 @@
+**/.vscode/
+**/.envs/
+**/.scripts/
+**/target/
+**/xxx_target/
+**/dbt_packages/
+**/logs/
+**/.draft/
+**/draft/
+!**/.gitkeep
