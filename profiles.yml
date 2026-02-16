@@ -1,0 +1,11 @@
+iowaliquor_retail_sales:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: '../../main/.databases/iowaliquor_retail_sales_dev.duckdb'
+      threads: 1
+
+    prod:
+      type: duckdb
+      path: '../../main/.databases/iowaliquor_retail_sales.duckdb'

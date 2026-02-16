@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: dtsources
+    schema: dtsources
+    tables:
+      - name: sales_2023_2025
+      - name: sales_to_2025
